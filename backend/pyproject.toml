@@ -1,0 +1,48 @@
+[tool.poetry]
+name = "agentflow"
+version = "1.0.0"
+description = "Multi-agent AI orchestration platform"
+authors = ["AgentFlow Team"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "0.111.0"
+uvicorn = {extras = ["standard"], version = "0.29.0"}
+sqlalchemy = {extras = ["asyncio"], version = "2.0.30"}
+asyncpg = "0.29.0"
+alembic = "1.13.1"
+pydantic = "2.7.1"
+pydantic-settings = "2.2.1"
+python-jose = {extras = ["cryptography"], version = "3.3.0"}
+passlib = {extras = ["bcrypt"], version = "1.7.4"}
+redis = "5.0.4"
+aioredis = "2.0.1"
+python-multipart = "0.0.9"
+httpx = "0.27.0"
+langchain = "0.2.0"
+langchain-openai = "0.1.7"
+langgraph = "0.0.55"
+tavily-python = "0.3.0"
+playwright = "1.43.0"
+pandas = "2.2.2"
+plotly = "5.21.0"
+pgvector = "0.2.5"
+openai = "1.30.1"
+confluent-kafka = "2.3.0"
+websockets = "12.0"
+langsmith = "0.1.65"
+opentelemetry-api = "1.24.0"
+opentelemetry-sdk = "1.24.0"
+opentelemetry-instrumentation-fastapi = "0.45b0"
+opentelemetry-exporter-otlp = "1.24.0"
+prometheus-client = "0.20.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "8.2.0"
+pytest-asyncio = "0.23.6"
+pytest-httpx = "0.30.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
